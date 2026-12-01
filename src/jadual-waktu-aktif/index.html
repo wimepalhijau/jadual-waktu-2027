@@ -161,10 +161,12 @@ body.pv .ak-nt{display:flex;gap:10px;align-items:stretch}body.pv .ak-nt>div{flex
 .aw2-t td{height:74px;vertical-align:top;background:#fff}
 .aw2-c{height:100%;min-height:74px;display:flex;flex-direction:column;position:relative}
 .aw2-p{flex:1;display:flex;flex-direction:column;justify-content:space-between;min-height:0}
-.aw2-p b{font-size:26px;text-align:center;padding-top:16px;line-height:1}
+.aw2-p b{font-size:20px;text-align:center;padding-top:15px;line-height:1;white-space:nowrap;overflow:hidden}
+.aw2-p b.md{font-size:15px;padding-top:17px}.aw2-p b.ln{font-size:10px;padding-top:19px;letter-spacing:-.02em}
+.aw2-c.wide .aw2-p b.md{font-size:18px;padding-top:16px}.aw2-c.wide .aw2-p b.ln{font-size:15px;padding-top:17px}
 .aw2-p i{font-style:normal;font-weight:700;font-size:9px;padding:0 4px 3px;line-height:1.1}
 .aw2-c.wide .aw2-p i{font-size:11px}
-.aw2-c.split .aw2-p b{font-size:14px;padding-top:3px}.aw2-c.split .aw2-p i{font-size:8px;padding-bottom:1px}
+.aw2-c.split .aw2-p b{font-size:12px;padding-top:3px}.aw2-c.split .aw2-p b.md{font-size:11px}.aw2-c.split .aw2-p b.ln{font-size:8px}.aw2-c.split .aw2-p i{font-size:8px;padding-bottom:1px}
 .aw2-c.lk::after{content:'🔒';position:absolute;top:1px;right:2px;font-size:11px}
 .aw2-c.bad{outline:3px solid #e00;outline-offset:-3px}
 .aw2-nt{font-size:10px;font-weight:700;color:#335;margin:2px 0 0}
@@ -186,8 +188,8 @@ body.pv .aw2-gk{font-size:14px}body.pv .aw2-nm{font-size:19px}
 body.pv .aw2-t thead th{height:34px;font-size:9px;padding-bottom:3px}body.pv .aw2-t thead th em{margin-bottom:2px}
 body.pv .aw2-t th.dn{height:48px;font-size:12px}body.pv .aw2-t th.dw{width:80px}
 body.pv .aw2-t td,body.pv .aw2-c{height:48px;min-height:48px}
-body.pv .aw2-p b{font-size:17px;padding-top:9px}body.pv .aw2-p i{font-size:7.5px}
-body.pv .aw2-c.split .aw2-p b{font-size:10px;padding-top:1px}body.pv .aw2-c.split .aw2-p i{font-size:6.5px}
+body.pv .aw2-p b{font-size:14px;padding-top:9px}body.pv .aw2-p b.md{font-size:11px;padding-top:10px}body.pv .aw2-p b.ln{font-size:7.5px;padding-top:12px}body.pv .aw2-c.wide .aw2-p b.md{font-size:13px}body.pv .aw2-c.wide .aw2-p b.ln{font-size:11px}body.pv .aw2-p i{font-size:7.5px}
+body.pv .aw2-c.split .aw2-p b{font-size:9px;padding-top:1px}body.pv .aw2-c.split .aw2-p b.md{font-size:8px}body.pv .aw2-c.split .aw2-p b.ln{font-size:6px}body.pv .aw2-c.split .aw2-p i{font-size:6.5px}
 body.pv .aw2-lg{font-size:9.5px}body.pv .aw2-lg th{font-size:10.5px;padding:1px 8px}body.pv .aw2-lg td{padding:0 8px}
 body.pv .aw2-sah{font-size:10px}body.pv .aw2-sah .s0{margin-bottom:12px}
 @media print{.aw2{min-width:0}}
@@ -1072,7 +1074,7 @@ function ascWHTML(G,mode,i,ed){
       let span=1;if(!ed){const sg=sig(es);while(p+span<PER.length&&p+span!==r&&p!==r&&sig(at(d,p+span))===sg&&es[0].sub!=='PER'&&es[0].sub!=='BY')span++}
       const by={};es.forEach(e=>{(by[e.sub]=by[e.sub]||[]);const w=who(e);if(w&&!by[e.sub].includes(w))by[e.sub].push(w)});
       Object.keys(by).forEach(sb=>{const x=L[sb]||(L[sb]={w:new Set(),n:0,t:new Set()});x.n+=span;by[sb].forEach(w=>x.w.add(w));es.filter(e=>e.sub===sb).forEach(e=>x.t.add(e.t))});
-      const parts=Object.keys(by).map(sb=>{const[bg,fg]=aw2Col(sb);return`<div class="aw2-p" style="background:${bg};color:${fg}"><b>${esc(sb)}</b><i>${esc(U(by[sb].join(kel?' / ':', ')))}</i></div>`}).join('');
+      const parts=Object.keys(by).map(sb=>{const[bg,fg]=aw2Col(sb);return`<div class="aw2-p" style="background:${bg};color:${fg}"><b${sb.length>6?' class="ln"':sb.length>3?' class="md"':''}>${esc(sb)}</b><i>${esc(U(by[sb].join(kel?' / ':', ')))}</i></div>`}).join('');
       const lk=es.some(e=>isLocked(e.t,d,p)),bad=!kel&&es.length>1&&new Set(es.flatMap(e=>e.cls||[])).size>1&&Object.keys(by).length>1;
       cells+=`<td colspan="${span}"${ds}><div class="aw2-c${span>1?' wide':''}${Object.keys(by).length>1?' split':''}${lk?' lk':''}${bad?' bad':''}">${parts}</div></td>`;p+=span}
     return`<tr><th class="dn">${AW2_DAYS[d]||dn}</th>${cells}</tr>`}).join('');
