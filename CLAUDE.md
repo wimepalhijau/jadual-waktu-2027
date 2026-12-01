@@ -110,4 +110,6 @@ Pengguna menukar 48 kod guru (singkatan) melalui hamparan Singkatan Guru (https:
 - Guru pemulihan: LIZ (Noraliza). Kelas pemulihan: **4 CRYSTAL** dan **3 AMBER + 3 EMERALD (gabung)**. Setiap satu BM 6 waktu + MT 4 waktu, serentak dengan pelajaran BM/MT kelas itu.
 - Kod subjek LIZ (v507, semua blok 2 waktu): `PBM(3A/3E)` serentak BM 3A FAM & 3E FNF (Isn w1–2, Sel w2–3, Jum w2–3); `PM(3A/3E)` serentak MT 3A ZMJ & 3E IS (Isn w5–6, Jum w5–6); `PBM(4C)` serentak BM 4C SUW (Sel w10–11, Rab w7–8, Kha w4–5); `PM(4C)` serentak MT 4C ARO (Rab w4–5, Jum w7–8). Label lama PBM/PM3(3C/4C) dibuang.
 - Pengguna benarkan LIZ 4 waktu berturut pada Jumaat sahaja. Untuk ini pelajaran kelas Tahun 3 & 4 (3A/3C/3D/3E/3O/3P, 4A/4C/4D/4E/4O) telah dialih (2026-12-01).
+- **v508:** kod disatukan jadi `PBM` (Pemulihan Bahasa Melayu) dan `PMT` (Pemulihan Matematik), dan pelajaran LIZ kini ada kelas (`[20]` untuk 4C, `[13,16]` untuk 3A+3E) supaya muncul dalam jadual kelas, serentak dengan BM/MT kelas (seperti pairing). Kelas bertindih BM+PBM / MT+PMT adalah sengaja.
+- Pemulihan 2 DIAMOND & 2 EMERALD (LIZ, tidak gabung): belum dimasukkan — beban melebihi 35 waktu; pengguna sedang tanya Cikgu Liza bilangan waktu (cadangan: buang P, 2D & 2E masing-masing BM 4 + MT 2).
 - Bila alih BM/MT kelas ini, alih slot LIZ sekali.
