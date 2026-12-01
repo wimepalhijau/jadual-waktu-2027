@@ -53,6 +53,11 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid 
 .btn.pri:active:not(:disabled){background:var(--btnp-a,var(--accent))}
 .btn:focus-visible{outline:2px solid var(--btnp-ring,#f5b400);outline-offset:2px}
 .btn.busy{opacity:.7;cursor:progress}
+.jmeter{position:relative;flex-basis:100%;width:100%;height:24px;border-radius:12px;background:#e5e7eb;overflow:hidden;margin:8px 0 10px;box-shadow:inset 0 0 0 1px #cbd5e1}
+.jmeter>div{height:100%;border-radius:12px;background:repeating-linear-gradient(45deg,#2563eb 0 10px,#60a5fa 10px 20px);background-size:28px 28px;animation:jmv .8s linear infinite;transition:width .4s}
+.jmeter span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:6px;font-size:12.5px;font-weight:700;color:#0f172a}
+.jmeter i{display:inline-block;font-style:normal;animation:jsp 1.2s linear infinite}
+@keyframes jmv{to{background-position:28px 0}}@keyframes jsp{to{transform:rotate(360deg)}}
 /* Gaya aSc */
 .asc{--ink:#111;font-family:Arial,Helvetica,sans-serif;color:var(--ink);padding:10px;border-radius:4px;min-width:980px;box-sizing:border-box}
 .asc-g{background:#e7e1f6}.asc-k{background:#c59cf0}
@@ -2397,6 +2402,7 @@ function janaView(){
     <li>BI disusun mengikut pola: Tahun 1 2+2+2+2, Tahun 2–6 2+2+2+3.</li>
     <li>MT disusun mengikut pola: Tahun 1 2+2+3, Tahun 2–6 2+2+2.</li>
     <li>PJ Tahun 2–6: dua waktu tunggal pada hari berselang (contoh Selasa dan Khamis).</li></ul>
+  ${JN&&JN.busy?`<div class="jmeter" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(JN.prog*100)}"><div style="width:${Math.max(3,Math.round(JN.prog*100))}%"></div><span><i>⏳</i> Sedang menjana jadual… ${Math.round(JN.prog*100)}%</span></div>`:''}
   ${janaScope()}
   <div class="bar"><button class="btn pri" data-a="janarun" ${ed&&!(JN&&JN.busy)?'':'disabled'}>${JN&&JN.busy&&!JN.scoped?'Menjana '+Math.round(JN.prog*100)+'%':'Jana semua kelas'}</button>
   <button class="btn pri" data-a="janasel" ${ed&&!(JN&&JN.busy)?'':'disabled'}>${JN&&JN.busy&&JN.scoped?'Menjana '+Math.round(JN.prog*100)+'%':'Jana kelas dipilih ('+Object.values(S.jscope||{}).filter(Boolean).length+')'}</button>
