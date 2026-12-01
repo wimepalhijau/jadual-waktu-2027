@@ -104,3 +104,7 @@ Pengguna menukar 48 kod guru (singkatan) melalui hamparan Singkatan Guru (https:
 - Settings → Pages → Source: *Deploy from a branch* → `main` / `/docs`.
 - URL: https://wimepalhijau.github.io/jadual-waktu-2027/
 - Repo public bermakna nama guru & jadual boleh dilihat sesiapa; `docs/index.html` diberi `noindex` supaya tidak diindeks enjin carian.
+
+## Pemulihan 4 CRYSTAL (2026-12-01)
+
+- Pengguna: 4 CRYSTAL ada kelas pemulihan — BM 6 waktu + MT 4 waktu serentak dengan LIZ (Noraliza). Slot LIZ `PBM(3C/4C)` = BM 4C SUW (Isn w5–6, Sel w11–12, Kha w6–7) dan `PM3(3C/4C)` = MT 4C ARO (Rab w5–6, Jum w8–9). Bila alih BM/MT 4 CRYSTAL, alih slot LIZ sekali. 3 CRYSTAL belum disahkan.
