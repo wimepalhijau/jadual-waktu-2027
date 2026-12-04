@@ -1,23 +1,23 @@
 {
-  "catatan": "",
-  "dihantar": 1794546297127,
-  "guru": "DATIN SERI ZARINA BANU BINTI MUMTAZ AHMAD",
-  "kod": "DSZ",
-  "oleh": "DATIN MARIATI",
-  "subjek": [
-    {
-      "kelas": [
-        "5 CRYSTAL"
-      ],
-      "kod": "BI",
-      "nama": "Bahasa Inggeris"
-    },
-    {
-      "kelas": [
-        "2 AMBER"
-      ],
-      "kod": "PM",
-      "nama": "Pendidikan Moral"
-    }
-  ]
+ "catatan": "",
+ "dihantar": 1794546297127,
+ "guru": "DATIN SERI ZARINA BANU BINTI MUMTAZ AHMAD",
+ "kod": "DSZ",
+ "oleh": "DATIN MARIATI",
+ "subjek": [
+  {
+   "kelas": [
+    "4 EMERALD"
+   ],
+   "kod": "BI",
+   "nama": "Bahasa Inggeris"
+  },
+  {
+   "kelas": [
+    "2 AMBER"
+   ],
+   "kod": "PM",
+   "nama": "Pendidikan Moral"
+  }
+ ]
 }
