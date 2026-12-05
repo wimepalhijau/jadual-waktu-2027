@@ -964,7 +964,7 @@ function listView(v){
     <button class="btn" data-a="del" ${sel<0||!canEdit()?'disabled':''}>Hapus</button>
     <span class="grow"></span><span class="pill">${arr.length} ${sc.title.toLowerCase()}</span></div>${conf}
     <div class="tw"><table><thead><tr>${sc.cols.map(c=>`<th>${c[0]}</th>`).join('')}</tr></thead><tbody>
-    ${arr.map((r,i)=>`<tr class="row ${i===sel?'sel':''}" data-i="${i}">${sc.cols.map(c=>`<td>${cell(r,c[1])}</td>`).join('')}</tr>`).join('')||`<tr><td colspan="${sc.cols.length}">Belum ada data. Tekan Baru.</td></tr>`}
+    ${(v==='guru'?arr.map((r,i)=>[r,i]).sort((a,b)=>String(a[0].name||'').localeCompare(String(b[0].name||''),'ms',{sensitivity:'base'})):arr.map((r,i)=>[r,i])).map(([r,i])=>`<tr class="row ${i===sel?'sel':''}" data-i="${i}">${sc.cols.map(c=>`<td>${cell(r,c[1])}</td>`).join('')}</tr>`).join('')||`<tr><td colspan="${sc.cols.length}">Belum ada data. Tekan Baru.</td></tr>`}
     </tbody></table></div>
     <p class="note">${canEdit()?(v==='kelas'?'Pilih satu baris, kemudian tekan Edit atau Hapus. Klik kanan pada kelas untuk pilih guru kelas dengan cepat.':v==='pelajaran'?'Pilih satu baris, kemudian tekan Edit atau Hapus. Klik kanan pada pelajaran untuk pilih guru yang mengajar dan kelasnya.':v==='guru'?'Pilih satu baris, kemudian tekan Edit atau Hapus. Klik kanan pada nama guru untuk pilih subjek dan kelas yang diajar.':'Pilih satu baris, kemudian tekan Edit atau Hapus.'):'Anda hanya boleh melihat. Minta akses Contributor kepada pemilik halaman untuk mengubah.'}</p>`;
 }

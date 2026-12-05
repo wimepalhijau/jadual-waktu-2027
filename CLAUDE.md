@@ -54,6 +54,7 @@ Versi asal (sumber kebenaran untuk suntingan bersama guru) berada di claude.ai:
 Kelas & kurikulum
 - Kelas 2027: Tahun 1 AMBER/CRYSTAL/DIAMOND/EMERALD/OPAL/PEARL/RUBY; Tahun 2 AMBER–EMERALD; Tahun 3 AMBER–PEARL (6); Tahun 4, 5 dan 6 AMBER/CRYSTAL/DIAMOND/EMERALD/OPAL — 32 kelas + 2 Prasekolah.
 - BM: Tahun 1 **12** (susunan 3+3+2+2+2), Tahun 2–3 11 (2+2+2+3+2), Tahun 4–6 9 (2+2+2+2+1).
+- **Sains Tahun 4–6: 2+2** (dua blok 2 waktu; pengguna 2026-12-05, `pola[4..6].SN`).
 - Tahun 1: BI 8 (2+2+2+2), MT 7 (2+2+3), ADM 4 (dua guru serentak), PJ1 3. Tahun 2–6: MT 2+2+2, BI 2+2+2+3, PJ 1+1 hari berselang.
 - Tahun 1 tiada PK, DMZ, PSV, SN, SEJ, RBT. ADM untuk Tahun 1 sahaja. SEJ dan RBT Tahun 4–6.
 - PI(q) 3 waktu = PI(q1) 1 waktu (guru PI(j)/PI(u) kelas itu) + PI(q2) 2 waktu berpasangan.
@@ -97,6 +98,14 @@ Guru
 ## Tukar kod guru (2026-11-20)
 
 Pengguna menukar 48 kod guru (singkatan) melalui hamparan Singkatan Guru (https://claude.ai/artifact/37Z4MZ9ds3Yj9ZCwUk3EMf). Kod lama dalam nota di atas merujuk kod sebelum tukar. Peta lama→baharu: NFJ→PKHEM, SAM→PKKO, AAM→ZIZ, ABA→ABU, ATA→MIZ, ANU→NUA, AMH→ATH, CSC→ARA, FMH→TIM, FAU→GEE, HAW→WIM, HAY→YAT, HHM→HAZ, IRT→IS, MSM→RIL, MZY→YAD, MHA→BOB, MAA→NIN, MAM→ASY, CSM→CHE, NAI→ALIA, NAA→WAA, NIK→YANI, NOR→NORA, NJA→LIZ, NOA→HUD, NAM→MAL, NUR→DIL, NFS→FAR, NZM→ZAW, NZA→IZZ, NUA→AIN, NQN→NISA, RMS→FID, RAP→KORA, RAS→RR, SMZ→IRA, SMM→SMS, SNB→NAD, SSS→SAL, SSY→SAR, SUH→ILA, SSA→FIA, WAW→WAS, ZAI→AAK, ZAH→ZUL, ZUR→INA, AFA→AISY. NMS kekal NMS. Borang PAI & BA turut dikemas kini. Kod kini boleh 2–5 huruf. Tukar kod dalam aplikasi (Guru → Tukar nama / singkatan) mengemas kini guru kelas, pasangan, borang & relif (`tukarKod`).
+
+## aSc Timetables (2026-12-05)
+
+- Pengguna mencuba aSc (komputer Windows, folder `C:\TimeTables`). Fail utama: `JW VERSI #2 (5 DIS) SAMA APLIKASI.roz` (abaikan #1 dan CUBAAN). JADUAL WAKTU AKTIF kekal jadual utama.
+- XML aSc dijana dengan skrip Python (scratchpad `/home/claude/asc/gen4.py`, data dari DB): daysdef lesson MESTI "Mana-mana hari" (`days="10000,01000,..."`), bukan "Setiap hari" `11111` (aSc anggap wajib setiap hari). Blok berturut jadi kad berkembar, tambah kad REHAT (waktu rehat ikut tahun) dan PKR Tahun 1 (guru waktu 3), warna subjek dari `subjects[].h`.
+- Butang "Eksport aSc XML" dalam aplikasi masih guna "Setiap hari" — belum dibetulkan (edit_version gagal cari teks).
+- Dalam aSc: Bells 2 = Tahun 1 (4: 9:10–9:25, rehat cetak 9:25–9:55, 5: 9:55 … 12: 13:25–13:55); Bells 3 = Prasekolah (5: 9:40–10:00, 6: 10:00–10:40). Kekangan: PJ masa off (Isnin; PJ2–6 waktu 8–12; PJ1 waktu 7–12), Kad Perhubungan PJ tidak sehari 2 kali & rehat tidak pecah blok BM/BI/MT/SN, guru max 7/hari, Parameter kelelahan 3 berturut.
+- Bila buat fail aSc baharu: Fail→Baru, set Maks waktu 12 dalam wizard, Impot XML, kemudian set semula loceng.
 
 ## GitHub Pages
 
