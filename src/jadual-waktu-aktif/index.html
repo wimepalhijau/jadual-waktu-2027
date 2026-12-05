@@ -753,7 +753,7 @@ function norm(o){o.groups=o.groups||[];o.kad=o.kad||[];
     if(!x)o.subjects.push({...def,tahun:[1]});else if(!x.tahun||!x.tahun.length)x.tahun=[1]});
   /* PK, DMZ and PSV are not taught in Year 1 (applied once, so the school can still change it in Pelajaran). */
   o.once=o.once||{};
-  if(!o.once.kad1){o.once.kad1=1;o.kad.push({jenis:'hari',name:'Tidak boleh pada hari yang sama.',subs:['PJ1','PJ2','PJ3','PJ4','PJ5','PJ6'],kls:[],param:'',nota:'PJ 1+1 hari berselang'},{jenis:'rehat',name:'Rehat tidak boleh berada di antara kumpulan pelajaran',subs:['BM','BI','MT','SN'],kls:[],param:'',nota:'Blok 2/3 waktu tidak dipisah oleh rehat'})}
+  if(!o.once.pk5a){o.once.pk5a=1;const _g=(o.teachers||[]).findIndex(t=>t.code==='ASY'),_c=(o.classes||[]).findIndex(c=>c.code==='5 AMBER');if(_g>=0&&_c>=0&&!(o.lessons||[]).some(l=>l[3]==='PK'&&(l[4]||[]).includes(_c))&&!(o.lessons||[]).some(l=>l[0]===_g&&l[1]===0&&l[2]===6))o.lessons.push([_g,0,6,'PK',[_c]])}if(!o.once.kad1){o.once.kad1=1;o.kad.push({jenis:'hari',name:'Tidak boleh pada hari yang sama.',subs:['PJ1','PJ2','PJ3','PJ4','PJ5','PJ6'],kls:[],param:'',nota:'PJ 1+1 hari berselang'},{jenis:'rehat',name:'Rehat tidak boleh berada di antara kumpulan pelajaran',subs:['BM','BI','MT','SN'],kls:[],param:'',nota:'Blok 2/3 waktu tidak dipisah oleh rehat'})}
   if(!o.once.tiadaT1){o.once.tiadaT1=1;
     [['PK','Pendidikan Kesihatan'],['DMZ','Dunia Muzik'],['PSV','Pendidikan Seni Visual']].forEach(([code,name])=>{
       const x=o.subjects.find(y=>y.code===code);if(!x)return;
