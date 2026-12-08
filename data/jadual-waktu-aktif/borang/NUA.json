@@ -1,9 +1,9 @@
 {
   "catatan": "",
-  "dihantar": 1795333051574,
+  "dihantar": 1796180442197,
   "guru": "ANUAR BIN IBRAHIM",
   "kod": "NUA",
-  "oleh": "",
+  "oleh": "DATIN MARIATI",
   "subjek": [
     {
       "kelas": [
@@ -12,13 +12,6 @@
       ],
       "kod": "BM",
       "nama": "Bahasa Melayu"
-    },
-    {
-      "kelas": [
-        "1 PEARL"
-      ],
-      "kod": "MT",
-      "nama": "Matematik"
     }
   ]
 }

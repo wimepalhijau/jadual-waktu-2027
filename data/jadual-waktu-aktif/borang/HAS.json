@@ -1,18 +1,25 @@
 {
   "catatan": "",
-  "dihantar": 1796266226605,
+  "dihantar": 1796441077391,
   "guru": "HERMAWATI BINTI HJ ABDUL SAMAD",
   "kod": "HAS",
-  "oleh": "DATIN MARIATI",
+  "oleh": "",
   "subjek": [
     {
       "kelas": [
         "4 CRYSTAL",
         "5 CRYSTAL",
-        "6 CRYSTAL"
+        "6 DIAMOND"
       ],
       "kod": "MT",
       "nama": "Matematik"
+    },
+    {
+      "kelas": [
+        "6 DIAMOND"
+      ],
+      "kod": "PSV",
+      "nama": "Pendidikan Seni Visual"
     }
   ]
 }

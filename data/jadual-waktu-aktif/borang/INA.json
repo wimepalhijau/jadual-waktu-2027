@@ -1,9 +1,9 @@
 {
   "catatan": "",
-  "dihantar": 1795070694087,
+  "dihantar": 1796273423498,
   "guru": "ZURINA BT. NASIR",
   "kod": "INA",
-  "oleh": "Borang Guru Bahasa Arab (Ustaz Aziz)",
+  "oleh": "DATIN MARIATI",
   "subjek": [
     {
       "kelas": [
@@ -16,6 +16,19 @@
       ],
       "kod": "BA",
       "nama": "Bahasa Arab"
+    },
+    {
+      "kelas": [
+        "3 AMBER",
+        "3 CRYSTAL",
+        "3 DIAMOND",
+        "3 EMERALD",
+        "4 CRYSTAL",
+        "4 EMERALD",
+        "6 DIAMOND"
+      ],
+      "kod": "TAS",
+      "nama": "Tasmik"
     }
   ]
 }

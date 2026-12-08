@@ -1,18 +1,10 @@
 {
   "catatan": "",
-  "dihantar": 1795074822546,
+  "dihantar": 1796698048156,
   "guru": "FATIN NADZIRA BT. FAUZI",
   "kod": "FNF",
   "oleh": "DATIN MARIATI",
   "subjek": [
-    {
-      "kelas": [
-        "5 AMBER",
-        "6 CRYSTAL"
-      ],
-      "kod": "PSV",
-      "nama": "Pendidikan Seni Visual"
-    },
     {
       "kelas": [
         "3 DIAMOND",
@@ -27,6 +19,15 @@
       ],
       "kod": "ADM",
       "nama": "Alam dan Manusia"
+    },
+    {
+      "kelas": [
+        "5 AMBER",
+        "5 CRYSTAL",
+        "6 CRYSTAL"
+      ],
+      "kod": "PSV",
+      "nama": "Pendidikan Seni Visual"
     }
   ]
 }

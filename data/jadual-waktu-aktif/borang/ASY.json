@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1795144927668,
+  "dihantar": 1796187376777,
   "guru": "MUHAMMAD ASYRAF B. MD NAWI",
   "kod": "ASY",
   "oleh": "",
@@ -11,31 +11,6 @@
       ],
       "kod": "PJ6",
       "nama": "Pendidikan Jasmani"
-    },
-    {
-      "kelas": [
-        "6 EMERALD",
-        "4 EMERALD"
-      ],
-      "kod": "PK",
-      "nama": "Pendidikan Kesihatan"
-    },
-    {
-      "kelas": [
-        "5 AMBER",
-        "5 OPAL"
-      ],
-      "kod": "PJ5",
-      "nama": "Pendidikan Jasmani"
-    },
-    {
-      "kelas": [
-        "4 AMBER",
-        "5 AMBER",
-        "5 OPAL"
-      ],
-      "kod": "PK",
-      "nama": "Pendidikan Kesihatan"
     },
     {
       "kelas": [
@@ -52,6 +27,23 @@
       ],
       "kod": "PJ4",
       "nama": "Pendidikan Jasmani"
+    },
+    {
+      "kelas": [
+        "5 AMBER",
+        "5 DIAMOND"
+      ],
+      "kod": "PJ5",
+      "nama": "Pendidikan Jasmani"
+    },
+    {
+      "kelas": [
+        "4 EMERALD",
+        "5 DIAMOND",
+        "6 EMERALD"
+      ],
+      "kod": "PK",
+      "nama": "Pendidikan Kesihatan"
     }
   ]
 }

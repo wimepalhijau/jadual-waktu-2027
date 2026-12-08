@@ -223,6 +223,36 @@
       }
     ],
     "groups": [],
+    "kad": [
+      {
+        "jenis": "hari",
+        "kls": [],
+        "name": "Tidak boleh pada hari yang sama.",
+        "nota": "PJ 1+1 hari berselang",
+        "param": "",
+        "subs": [
+          "PJ1",
+          "PJ2",
+          "PJ3",
+          "PJ4",
+          "PJ5",
+          "PJ6"
+        ]
+      },
+      {
+        "jenis": "rehat",
+        "kls": [],
+        "name": "Rehat tidak boleh berada di antara kumpulan pelajaran",
+        "nota": "Blok 2/3 waktu tidak dipisah oleh rehat",
+        "param": "",
+        "subs": [
+          "BM",
+          "BI",
+          "MT",
+          "SN"
+        ]
+      }
+    ],
     "kur": {
       "0": {
         "PI(u)": 4
@@ -17363,10 +17393,20 @@
         [
           9
         ]
+      ],
+      [
+        28,
+        0,
+        6,
+        "PK",
+        [
+          24
+        ]
       ]
     ],
     "once": {
       "hapusPKR": 1,
+      "kad1": 1,
       "kurBM": 1,
       "kurPJ1": 1,
       "kurT1": 1,
@@ -17376,6 +17416,7 @@
       "pemu3AE": 1,
       "pentadbir1": 1,
       "piq12": 1,
+      "pk5a": 1,
       "polaBI": 1,
       "polaBM1": 1,
       "polaBM23": 1,
@@ -17767,8 +17808,7 @@
         "pentadbir": true,
         "subs": [
           "PER",
-          "BY",
-          "PM"
+          "BY"
         ],
         "tahun": [
           1
@@ -17904,6 +17944,7 @@
           "BY",
           "BM",
           "ADM",
+          "PM",
           "PSV"
         ]
       },
@@ -17935,9 +17976,9 @@
         "subs": [
           "PER",
           "BY",
-          "PSV",
           "BM",
-          "ADM"
+          "ADM",
+          "PSV"
         ]
       },
       {
@@ -18532,5 +18573,5 @@
       }
     ]
   },
-  "savedAt": 1796447282245
+  "savedAt": 1796698049374
 }

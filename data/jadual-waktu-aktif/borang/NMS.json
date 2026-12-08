@@ -11,6 +11,16 @@
       ],
       "kod": "RBT",
       "nama": "Reka Bentuk dan Teknologi"
+    },
+    {
+      "kelas": [
+        "3 CRYSTAL",
+        "3 PEARL",
+        "4 EMERALD",
+        "5 OPAL"
+      ],
+      "kod": "SN",
+      "nama": "Sains"
     }
   ]
 }

@@ -1,18 +1,10 @@
 {
   "catatan": "",
-  "dihantar": 1795144452307,
+  "dihantar": 1796438534148,
   "guru": "ISKANDAR RAZIN TSEN B. ABDULLAH",
   "kod": "IS",
   "oleh": "DATIN MARIATI",
   "subjek": [
-    {
-      "kelas": [
-        "3 EMERALD",
-        "6 DIAMOND"
-      ],
-      "kod": "MT",
-      "nama": "Matematik"
-    },
     {
       "kelas": [
         "3 CRYSTAL",
@@ -36,6 +28,14 @@
       ],
       "kod": "PK",
       "nama": "Pendidikan Kesihatan"
+    },
+    {
+      "kelas": [
+        "3 EMERALD",
+        "6 AMBER"
+      ],
+      "kod": "MT",
+      "nama": "Matematik"
     }
   ]
 }

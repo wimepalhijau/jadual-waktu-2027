@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1795074908310,
+  "dihantar": 1796698047499,
   "guru": "DANIAL HAZIQ BIN ABDULLAH",
   "kod": "DHA",
   "oleh": "DATIN MARIATI",
@@ -14,20 +14,25 @@
     },
     {
       "kelas": [
-        "4 AMBER",
-        "5 CRYSTAL",
-        "6 DIAMOND",
-        "6 EMERALD"
-      ],
-      "kod": "PSV",
-      "nama": "Pendidikan Seni Visual"
-    },
-    {
-      "kelas": [
         "1 OPAL"
       ],
       "kod": "ADM",
       "nama": "Alam dan Manusia"
+    },
+    {
+      "kelas": [
+        "4 AMBER"
+      ],
+      "kod": "PM",
+      "nama": "Pendidikan Moral"
+    },
+    {
+      "kelas": [
+        "4 AMBER",
+        "6 EMERALD"
+      ],
+      "kod": "PSV",
+      "nama": "Pendidikan Seni Visual"
     }
   ]
 }

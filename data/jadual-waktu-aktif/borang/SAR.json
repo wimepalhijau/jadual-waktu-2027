@@ -1,9 +1,9 @@
 {
   "catatan": "",
-  "dihantar": 1795070694087,
+  "dihantar": 1796273409745,
   "guru": "SITI SARAH BT. YUSOFF",
   "kod": "SAR",
-  "oleh": "Borang Guru Bahasa Arab (Ustaz Aziz)",
+  "oleh": "DATIN MARIATI",
   "subjek": [
     {
       "kelas": [
@@ -20,7 +20,11 @@
     },
     {
       "kelas": [
-        "6 CRYSTAL"
+        "4 OPAL",
+        "5 AMBER",
+        "5 CRYSTAL",
+        "6 AMBER",
+        "6 OPAL"
       ],
       "kod": "TAS",
       "nama": "Tasmik"

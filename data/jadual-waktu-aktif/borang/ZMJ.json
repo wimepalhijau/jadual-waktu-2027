@@ -1,19 +1,10 @@
 {
   "catatan": "",
-  "dihantar": 1795359710046,
+  "dihantar": 1796438534541,
   "guru": "ZURINA BT MOHD JAMANI",
   "kod": "ZMJ",
   "oleh": "DATIN MARIATI",
   "subjek": [
-    {
-      "kelas": [
-        "3 AMBER",
-        "6 AMBER",
-        "6 OPAL"
-      ],
-      "kod": "MT",
-      "nama": "Matematik"
-    },
     {
       "kelas": [
         "2 DIAMOND",
@@ -29,6 +20,15 @@
       ],
       "kod": "SEJ",
       "nama": "Sejarah"
+    },
+    {
+      "kelas": [
+        "3 AMBER",
+        "6 CRYSTAL",
+        "6 OPAL"
+      ],
+      "kod": "MT",
+      "nama": "Matematik"
     }
   ]
 }

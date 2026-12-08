@@ -1,27 +1,27 @@
 {
   "catatan": "",
-  "dihantar": 1795144927668,
+  "dihantar": 1796266226244,
   "guru": "MOHD KHAIRI BIN HAMID",
   "kod": "MKH",
-  "oleh": "",
+  "oleh": "DATIN MARIATI",
   "subjek": [
     {
       "kelas": [
-        "5 AMBER"
+        "6 DIAMOND"
       ],
-      "kod": "MT",
-      "nama": "Matematik"
+      "kod": "PJ6",
+      "nama": "Pendidikan Jasmani"
     },
     {
       "kelas": [
-        "5 DIAMOND"
+        "5 OPAL"
       ],
       "kod": "PJ5",
       "nama": "Pendidikan Jasmani"
     },
     {
       "kelas": [
-        "5 DIAMOND",
+        "5 OPAL",
         "6 DIAMOND"
       ],
       "kod": "PK",
@@ -29,10 +29,10 @@
     },
     {
       "kelas": [
-        "6 DIAMOND"
+        "3 OPAL"
       ],
-      "kod": "PJ6",
-      "nama": "Pendidikan Jasmani"
+      "kod": "MT",
+      "nama": "Matematik"
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "catatan": "",
-  "dihantar": 1795070694087,
+  "dihantar": 1796273500572,
   "guru": "SHAHIRA BT. MOHD ZAMARI",
   "kod": "IRA",
-  "oleh": "Borang Guru Bahasa Arab (Ustaz Aziz)",
+  "oleh": "DATIN MARIATI",
   "subjek": [
     {
       "kelas": [
@@ -16,6 +16,19 @@
       ],
       "kod": "BA",
       "nama": "Bahasa Arab"
+    },
+    {
+      "kelas": [
+        "1 OPAL",
+        "1 PEARL",
+        "1 RUBY",
+        "2 DIAMOND",
+        "2 EMERALD",
+        "3 OPAL",
+        "3 PEARL"
+      ],
+      "kod": "TAS",
+      "nama": "Tasmik"
     }
   ]
 }

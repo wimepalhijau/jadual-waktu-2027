@@ -1,9 +1,9 @@
 {
   "catatan": "",
-  "dihantar": 1795070694087,
+  "dihantar": 1796273487976,
   "guru": "ABD AZIZ BIN MOHD ZAIN",
   "kod": "ZIZ",
-  "oleh": "Borang Guru Bahasa Arab (Ustaz Aziz)",
+  "oleh": "DATIN MARIATI",
   "subjek": [
     {
       "kelas": [
@@ -17,6 +17,18 @@
       ],
       "kod": "BA",
       "nama": "Bahasa Arab"
+    },
+    {
+      "kelas": [
+        "1 AMBER",
+        "1 CRYSTAL",
+        "1 DIAMOND",
+        "1 EMERALD",
+        "2 AMBER",
+        "2 CRYSTAL"
+      ],
+      "kod": "TAS",
+      "nama": "Tasmik"
     }
   ]
 }

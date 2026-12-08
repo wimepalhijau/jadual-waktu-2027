@@ -1,9 +1,9 @@
 {
   "catatan": "",
-  "dihantar": 1795070694087,
+  "dihantar": 1796273046512,
   "guru": "NURIZZATI BT. ZAHARINUDDIN",
   "kod": "IZZ",
-  "oleh": "Borang Guru Bahasa Arab (Ustaz Aziz)",
+  "oleh": "DATIN MARIATI",
   "subjek": [
     {
       "kelas": [
@@ -16,6 +16,19 @@
       ],
       "kod": "BA",
       "nama": "Bahasa Arab"
+    },
+    {
+      "kelas": [
+        "4 AMBER",
+        "4 DIAMOND",
+        "5 DIAMOND",
+        "5 EMERALD",
+        "5 OPAL",
+        "6 CRYSTAL",
+        "6 EMERALD"
+      ],
+      "kod": "TAS",
+      "nama": "Tasmik"
     }
   ]
 }
