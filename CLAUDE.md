@@ -64,7 +64,7 @@ Kelas & kurikulum
 - TAS kelas yang ada Pendidikan Moral diletak di waktu terakhir sesi.
 - Tahun 1–3: tidak lebih 4 subjek berbeza sehari.
 - **Pembentukan Karakter (PKR) Tahun 1**: setiap hari 09:10–09:25, diajar oleh **guru subjek waktu sebelumnya** (waktu 3, 08:40–09:10) kelas itu pada hari itu (tiada pelajaran PKR dalam data; aplikasi kira sendiri `pkList()`, tindihan guru PKR dilapor dalam Semak; Jana (`janaAdd/janaConf` melalui `J.pkA`, `genBorang` melalui `tY`) dan isi slot (`bilDo`) mengelaknya). `PK.on=true, guru:false`. Rehat Tahun 1 jadi 09:25–09:55 dan semua waktu Tahun 1 selepas rehat anjak 15 minit lewat (pilihan pengguna 2026-11-17). PJ Tahun 1 boleh tamat paling lewat **11:10** (pengguna 2026-12-10; dulu 10:55).
-- **Waktu balik** (pengguna 2026-11-20): Tahun 2–3 balik 1:10 petang Isnin–Khamis (waktu 11 terakhir); Tahun 4–6 balik 1:40 (waktu 12), Rabu 1:10; Jumaat semua hingga 12:10 (waktu 9). Aplikasi: `TAMAT`/`endP(c,d)` (Semak 'Waktu balik', isi slot, Jana dari borang). Jangan ubah guru kelas/pembantu bila mengalih pelajaran.
+- **Waktu balik** (pengguna 2026-12-16): Tahun 1–3 Isnin 1:40, Selasa–Khamis 1:10, Jumaat 12:10; Tahun 4–6 Isnin/Selasa/Khamis 1:40, Rabu 1:10, Jumaat 12:10. `TAMAT={1-3:[11,10,10,10,8],4-6:[11,11,10,11,8]}`. Tahun 1 kini tepat 47 slot = 47 waktu (penuh). Aplikasi: `TAMAT`/`endP(c,d)` (Semak 'Waktu balik', isi slot, Jana dari borang). Jangan ubah guru kelas/pembantu bila mengalih pelajaran.
 - Rehat: Tahun 1 & 4 09:10–09:40; Tahun 2 & 3 09:40–10:10; Tahun 5 & 6 10:10–10:40; Prasekolah 10:00–10:40.
 
 Guru
@@ -161,3 +161,8 @@ Pengguna menukar 48 kod guru (singkatan) melalui hamparan Singkatan Guru (https:
 - Baki: 1A Rabu ADM (RR) w1 tetapi PKR MFZ. Lebih banyak isu guru >3 berturut/tukar kelas.
 - aSc: fail baharu `C:\TimeTables\JW VERSI 5 - 16 DIS PKR GURU SAMA.roz` dari `jadual-waktu-2027-aSc-16dis.xml` (gen5.py: kad REHAT semua tahun termasuk Tahun 1 w4; PKR subjek biasa). Tahun 1 kini guna loceng biasa.
 - **Buang MKH (pengguna 2026-12-16):** migrasi `once.buangMKH1216` (DB v680): guru indeks 25 jadi `TIADA` / "TIADA GURU" (indeks kekal, pelajaran MT 3O, PJ5+PK 5O, PJ6+PK 6D kekal di slot sama), PD/PER/BY MKH dipadam, pembantu 5 OPAL dikosongkan. `borang/MKH` dipadam, diganti `borang/TIADA`. Fail aSc VERSI 5 masih ada MKH.
+
+## 2026-12-16 (petang 2): Waktu balik baharu + Tahun 1 penuh
+- Aplikasi v1797400511: `TAMAT` dikemas kini (lihat peraturan Waktu balik). Migrasi `once.tamat1216` (DB v681): Tahun 1 disusun semula (scratchpad /home/claude/g1a/t1x.py + t1final.json; 1R BM Rab w5 dialih ke Kha w10, PJ1 ASY ke Rab w5) + 3 tukar slot kelas lain: 3D PI(q1) SAL Kha w10↔PK SCD Isn w3; 2E BA IRA Rab w10↔PK RIL Isn w8; 6C PI(q1) NISA Rab w6↔BM HAZ Jum w8.
+- Baki: PKR 1A Rab (ADM RR sebelum, PKR MFZ) & 1D Rab (ADM sebelum, PKR NUA) tidak ikut 'guru sama'; BM 1R Khamis 3 berturut; banyak isu guru >3 berturut.
+- XML aSc v681: `C:\TimeTables\jadual-waktu-2027-aSc-16dis-v6.xml` (tiada MKH). Belum diimport — skrin komputer pengguna berkunci.
