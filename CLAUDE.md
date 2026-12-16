@@ -154,3 +154,9 @@ Pengguna menukar 48 kod guru (singkatan) melalui hamparan Singkatan Guru (https:
 - Pengguna: rehat T1 9:10–9:40, T2 & T3 9:40–10:10, T4 9:10–9:40, T5 & T6 10:10–10:40 (T6 disahkan). PKR 30 minit Isnin–Khamis sebelum rehat, **Tahun 1 sahaja**, guru = guru PJ/PI(q1)/BM/MT kelas itu. TAS 2 waktu seminggu dikembalikan (guru seperti v653).
 - Aplikasi v1797395405: `PK.on=false` (tiada lagi anjak 30 minit / slot TAS/PKR); `hadRows` abaikan PKR dalam kiraan 4 subjek. Migrasi `once.pkr1216` (DB v678): ganti semua pelajaran kelas Tahun 1 [2..8] dengan susunan CP-SAT (scratchpad /home/claude/g1a/t1h.py, data v677.json), tambah subjek `PKR`, `kur[1].TAS=2`, `kur[1].PKR=4`. PKR = pelajaran biasa waktu indeks 2 (8:40–9:10) Isn–Kha.
 - Baki: Isnin waktu 2 kosong untuk 1O, 1P, 1R; 12 hari-kelas tamat waktu 12 (1:40); BM dua kali sehari di 3 tempat; beberapa guru >3 berturut / tukar kelas tanpa rehat.
+
+## 2026-12-16 (petang): Guru PKR = guru subjek sebelumnya
+- Pengguna: subjek sebelum PKR (waktu indeks 1, 8:10–8:40) mesti guru yang sama dengan guru PKR. Guru PKR dibenarkan: guru PJ, PI(q1), BM, MT, BA, BI kelas itu. Isnin hanya subjek 1 waktu (PI(j)/PI(q1)/BA) muat sebelum PKR.
+- Migrasi `once.pkrSama1216` (DB v679): Tahun 1 disusun semula (scratchpad /home/claude/g1a/t1s3.py, data v678s.json) + 5 tukar slot kelas lain (kebenaran pengguna): 3O Isn BA IRA w1-2↔BI ABU w5-6; 4E Isn PI(q2) WAA/ZAW w1-2↔BI DSZ w10-11; 3A Rab PJ3 FIA w2↔BI RIL w6; 2E PI(j) Sel w10↔PI(q1) Jum w3 (NSA); 2E SN ALIA Rab w10↔BA IRA Isn w3.
+- Baki: 1A Rabu ADM (RR) w1 tetapi PKR MFZ. Lebih banyak isu guru >3 berturut/tukar kelas.
+- aSc: fail baharu `C:\TimeTables\JW VERSI 5 - 16 DIS PKR GURU SAMA.roz` dari `jadual-waktu-2027-aSc-16dis.xml` (gen5.py: kad REHAT semua tahun termasuk Tahun 1 w4; PKR subjek biasa). Tahun 1 kini guna loceng biasa.
