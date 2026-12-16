@@ -149,3 +149,8 @@ Pengguna menukar 48 kod guru (singkatan) melalui hamparan Singkatan Guru (https:
 - Pengguna susun 1 AMBER dalam aSc (`C:\TimeTables\jw versi#1 (4 januari 2027).roz`; fail itu hanya ada 1A & 3A). Eksport XML: `C:\TimeTables\eksport-4jan2027-16dis.xml` (Fail → Ekspot → aSc Timetables 2012 XML).
 - Migrasi `once.asc1A1216` (DB v677): ganti semua pelajaran kelas [2]. TAS 2 waktu dalam aSc dibuang (Tasmik kini slot PKR). 9 blok dialih untuk elak 4 tindihan (MIZ Isn w2–3, RR Kha w6, RAN Sel w8, YAT PKR Isn). Baki: BM dua kali Isnin; Isnin tamat w11; beberapa guru >3 berturut.
 - 3 AMBER dari aSc TIDAK diimport: kad REHAT di tempat salah (pelajaran jatuh pada rehat Tahun 3) & pemulihan 3E tidak sepadan. Tunggu pengguna betulkan di aSc.
+
+## 2026-12-16 (tengah hari): Rehat Tahun 1 9:10 + PKR subjek biasa
+- Pengguna: rehat T1 9:10–9:40, T2 & T3 9:40–10:10, T4 9:10–9:40, T5 & T6 10:10–10:40 (T6 disahkan). PKR 30 minit Isnin–Khamis sebelum rehat, **Tahun 1 sahaja**, guru = guru PJ/PI(q1)/BM/MT kelas itu. TAS 2 waktu seminggu dikembalikan (guru seperti v653).
+- Aplikasi v1797395405: `PK.on=false` (tiada lagi anjak 30 minit / slot TAS/PKR); `hadRows` abaikan PKR dalam kiraan 4 subjek. Migrasi `once.pkr1216` (DB v678): ganti semua pelajaran kelas Tahun 1 [2..8] dengan susunan CP-SAT (scratchpad /home/claude/g1a/t1h.py, data v677.json), tambah subjek `PKR`, `kur[1].TAS=2`, `kur[1].PKR=4`. PKR = pelajaran biasa waktu indeks 2 (8:40–9:10) Isn–Kha.
+- Baki: Isnin waktu 2 kosong untuk 1O, 1P, 1R; 12 hari-kelas tamat waktu 12 (1:40); BM dua kali sehari di 3 tempat; beberapa guru >3 berturut / tukar kelas tanpa rehat.
