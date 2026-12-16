@@ -165,4 +165,4 @@ Pengguna menukar 48 kod guru (singkatan) melalui hamparan Singkatan Guru (https:
 ## 2026-12-16 (petang 2): Waktu balik baharu + Tahun 1 penuh
 - Aplikasi v1797400511: `TAMAT` dikemas kini (lihat peraturan Waktu balik). Migrasi `once.tamat1216` (DB v681): Tahun 1 disusun semula (scratchpad /home/claude/g1a/t1x.py + t1final.json; 1R BM Rab w5 dialih ke Kha w10, PJ1 ASY ke Rab w5) + 3 tukar slot kelas lain: 3D PI(q1) SAL Kha w10↔PK SCD Isn w3; 2E BA IRA Rab w10↔PK RIL Isn w8; 6C PI(q1) NISA Rab w6↔BM HAZ Jum w8.
 - Baki: PKR 1A Rab (ADM RR sebelum, PKR MFZ) & 1D Rab (ADM sebelum, PKR NUA) tidak ikut 'guru sama'; BM 1R Khamis 3 berturut; banyak isu guru >3 berturut.
-- XML aSc v681: `C:\TimeTables\jadual-waktu-2027-aSc-16dis-v6.xml` (tiada MKH). Belum diimport — skrin komputer pengguna berkunci.
+- aSc v681: `C:\TimeTables\JW VERSI 6 - 16 DIS WAKTU BALIK BARU.roz` (dari `jadual-waktu-2027-aSc-16dis-v6.xml`, tiada MKH, guru TIADA). Fail VERSI 5 tersimpan dengan nama `document1.rozJW VERSI 5 - 16 DIS PKR GURU SAMA.roz` (lapuk).
