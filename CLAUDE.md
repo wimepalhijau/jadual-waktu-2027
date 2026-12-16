@@ -53,17 +53,17 @@ Versi asal (sumber kebenaran untuk suntingan bersama guru) berada di claude.ai:
 
 Kelas & kurikulum
 - Kelas 2027: Tahun 1 AMBER/CRYSTAL/DIAMOND/EMERALD/OPAL/PEARL/RUBY; Tahun 2 AMBER–EMERALD; Tahun 3 AMBER–PEARL (6); Tahun 4, 5 dan 6 AMBER/CRYSTAL/DIAMOND/EMERALD/OPAL — 32 kelas + 2 Prasekolah.
-- BM: Tahun 1 **12** (susunan 3+3+2+2+2), Tahun 2–3 11 (2+2+2+3+2), Tahun 4–6 9 (2+2+2+2+1).
+- BM: Tahun 1 **10** (susunan 2+2+2+2+2; pengguna 2026-12-09, dulu 12 = 3+3+2+2+2). Rumus baharu: sekolah boleh pilih BM Tahun 1 10 atau 12 waktu; kini pilih 10. Untuk kembali ke 12, pulihkan 14 pelajaran dalam nota 2026-12-09 (malam), Tahun 2–3 11 (2+2+2+3+2), Tahun 4–6 9 (2+2+2+2+1).
 - **Sains Tahun 4–6: 2+2** (dua blok 2 waktu; pengguna 2026-12-05, `pola[4..6].SN`).
 - Tahun 1: BI 8 (2+2+2+2), MT 7 (2+2+3), ADM 4 (dua guru serentak), PJ1 3. Tahun 2–6: MT 2+2+2, BI 2+2+2+3, PJ 1+1 hari berselang.
 - Tahun 1 tiada PK, DMZ, PSV, SN, SEJ, RBT. ADM untuk Tahun 1 sahaja. SEJ dan RBT Tahun 4–6.
 - PI(q) 3 waktu = PI(q1) 1 waktu (guru PI(j)/PI(u) kelas itu) + PI(q2) 2 waktu berpasangan.
-- PJ1–PJ6 mesti tamat selewat-lewatnya **11:10 pagi** (10:40–11:10 di bawah bumbung; pengguna 2026-11-20, dulu 10:40); Tahun 1 hingga 10:55.
+- PJ1–PJ6 mesti tamat selewat-lewatnya **11:10 pagi** (10:40–11:10 di bawah bumbung; pengguna 2026-11-20, dulu 10:40); Tahun 1 juga 11:10 (sejak 2026-12-10).
 - **Tiada PJ pada hari Isnin.**
 - **Tahun 2–6: guru PK (Pendidikan Kesihatan) sama dengan guru PJ kelas itu** (pengguna 2026-11-20). Hamparan Guru PJ 2027: https://claude.ai/artifact/5pF63Gcn3qzG8bMVK5f1q8 (lajur Guru PJ = pilihan; bila pengguna kata siap, masukkan PJ+PK ke `borang`).
 - TAS kelas yang ada Pendidikan Moral diletak di waktu terakhir sesi.
 - Tahun 1–3: tidak lebih 4 subjek berbeza sehari.
-- **Pembentukan Karakter (PKR) Tahun 1**: setiap hari 09:10–09:25, diajar oleh **guru subjek waktu sebelumnya** (waktu 3, 08:40–09:10) kelas itu pada hari itu (tiada pelajaran PKR dalam data; aplikasi kira sendiri `pkList()`, tindihan guru PKR dilapor dalam Semak; Jana (`janaAdd/janaConf` melalui `J.pkA`, `genBorang` melalui `tY`) dan isi slot (`bilDo`) mengelaknya). `PK.on=true, guru:false`. Rehat Tahun 1 jadi 09:25–09:55 dan semua waktu Tahun 1 selepas rehat anjak 15 minit lewat (pilihan pengguna 2026-11-17). PJ Tahun 1 boleh tamat paling lewat **10:55** (peraturan dilonggarkan oleh pengguna 2026-11-17; tahun lain kini 11:10 sejak 2026-11-20).
+- **Pembentukan Karakter (PKR) Tahun 1**: setiap hari 09:10–09:25, diajar oleh **guru subjek waktu sebelumnya** (waktu 3, 08:40–09:10) kelas itu pada hari itu (tiada pelajaran PKR dalam data; aplikasi kira sendiri `pkList()`, tindihan guru PKR dilapor dalam Semak; Jana (`janaAdd/janaConf` melalui `J.pkA`, `genBorang` melalui `tY`) dan isi slot (`bilDo`) mengelaknya). `PK.on=true, guru:false`. Rehat Tahun 1 jadi 09:25–09:55 dan semua waktu Tahun 1 selepas rehat anjak 15 minit lewat (pilihan pengguna 2026-11-17). PJ Tahun 1 boleh tamat paling lewat **11:10** (pengguna 2026-12-10; dulu 10:55).
 - **Waktu balik** (pengguna 2026-11-20): Tahun 2–3 balik 1:10 petang Isnin–Khamis (waktu 11 terakhir); Tahun 4–6 balik 1:40 (waktu 12), Rabu 1:10; Jumaat semua hingga 12:10 (waktu 9). Aplikasi: `TAMAT`/`endP(c,d)` (Semak 'Waktu balik', isi slot, Jana dari borang). Jangan ubah guru kelas/pembantu bila mengalih pelajaran.
 - Rehat: Tahun 1 & 4 09:10–09:40; Tahun 2 & 3 09:40–10:10; Tahun 5 & 6 10:10–10:40; Prasekolah 10:00–10:40.
 
@@ -103,8 +103,10 @@ Pengguna menukar 48 kod guru (singkatan) melalui hamparan Singkatan Guru (https:
 
 - Pengguna mencuba aSc (komputer Windows, folder `C:\TimeTables`). Fail utama: `JW VERSI #2 (5 DIS) SAMA APLIKASI.roz` (abaikan #1 dan CUBAAN). JADUAL WAKTU AKTIF kekal jadual utama.
 - XML aSc dijana dengan skrip Python (scratchpad `/home/claude/asc/gen4.py`, data dari DB): daysdef lesson MESTI "Mana-mana hari" (`days="10000,01000,..."`), bukan "Setiap hari" `11111` (aSc anggap wajib setiap hari). Blok berturut jadi kad berkembar, tambah kad REHAT (waktu rehat ikut tahun) dan PKR Tahun 1 (guru waktu 3), warna subjek dari `subjects[].h`.
-- Butang "Eksport aSc XML" dalam aplikasi masih guna "Setiap hari" — belum dibetulkan (edit_version gagal cari teks).
+- **2026-12-09:** Butang "Eksport aSc XML" dalam aplikasi dibetulkan (sama logik gen4): "Mana-mana hari", waktu berturut jadi kad berkembar (BM/PBM 2+2+2 = 3 kad x 2), kad REHAT & PKR, warna subjek. Fungsi lama dinamakan `ascXmlLama`.
 - Dalam aSc: Bells 2 = Tahun 1 (4: 9:10–9:25, rehat cetak 9:25–9:55, 5: 9:55 … 12: 13:25–13:55); Bells 3 = Prasekolah (5: 9:40–10:00, 6: 10:00–10:40). Kekangan: PJ masa off (Isnin; PJ2–6 waktu 8–12; PJ1 waktu 7–12), Kad Perhubungan PJ tidak sehari 2 kali & rehat tidak pecah blok BM/BI/MT/SN, guru max 7/hari, Parameter kelelahan 3 berturut.
+- **Cadangan rehat baharu (pengguna 2026-12-05, DITANGGUH):** Tahun 1 9:25–9:55 (kekal), Tahun 2 9:10–9:40 (dulu 9:40), Tahun 3 & 4 9:40–10:10 (Tahun 4 dulu 9:10), Tahun 5 & 6 10:10–10:40. Perlu susun semula hampir semua jadual Tahun 2 & 4 (cubaan carian: 22/45 hari-kelas tak boleh dibaiki dalam hari sama). Buat bila jana semula nanti; `rehat[2]=3`, `rehat[4]=4`.
+- Dalam aSc, JANGAN tekan **Periksa** (ia keluarkan semua kad tak berkunci untuk uji jana) — guna **Pengesahan**.
 - Bila buat fail aSc baharu: Fail→Baru, set Maks waktu 12 dalam wizard, Impot XML, kemudian set semula loceng.
 
 ## GitHub Pages
@@ -122,3 +124,28 @@ Pengguna menukar 48 kod guru (singkatan) melalui hamparan Singkatan Guru (https:
 - **v508:** kod disatukan jadi `PBM` (Pemulihan Bahasa Melayu) dan `PMT` (Pemulihan Matematik), dan pelajaran LIZ kini ada kelas (`[20]` untuk 4C, `[13,16]` untuk 3A+3E) supaya muncul dalam jadual kelas, serentak dengan BM/MT kelas (seperti pairing). Kelas bertindih BM+PBM / MT+PMT adalah sengaja.
 - **v533 (2026-12-02): Pemulihan 2 DIAMOND & 2 EMERALD dimasukkan** (LIZ, tidak gabung, kelas `[11]`/`[12]`): PBM 2+2+2, PMT 2+2, serentak BM/MT kelas. Pengguna benarkan LIZ 8 waktu dan 4 berturut pada **Rabu** (selain Jumaat). Jadual LIZ: Isn 3A/3E PBM w1–2, PMT w5–6, 2E PBM w9–10; Sel 3A/3E PBM w2–3, 2E PMT w5–6, 2D PBM w8–9; Rab 2E PBM w2–3, 2D PBM w5–6, 2D PMT w8–9, P w10–11; Kha 2D PBM w2–3, 2D PMT w5–6, 2E PBM w9–10; Jum 3A/3E PBM w2–3, PMT w5–6, 2E PMT w7–8. ~83 pelajaran kelas Tahun 1–5 dialih untuk muatkan.
 - Bila alih BM/MT kelas ini, alih slot LIZ sekali.
+
+## 2026-12-08
+- DHA: PSV 4 AMBER & 5 CRYSTAL dibuang (borang & jadual); DHA ajar PM 4 AMBER 6 waktu serentak semua slot PI (v637). PSV 4A & 5C kini tiada guru.
+- Pemulihan dalam DB telah hilang (sebelum v632). v638: LIZ 2D (PBM Sel w9-10, Rab w1-2, Kha w2-3; PMT Isn w9-10, Sel w5-6) & 2E (PBM Isn w1-2, Rab w5-6, Jum w1-2; PMT Isn w5-6, Jum w5-6), kelas [11]/[12].
+- 3A+3E gabung BELUM: BM/MT 3A & 3E tiada slot sama. Carian (scratchpad /home/claude/fix/c638.py, beam, ~20 min/aras) dihentikan atas permintaan pengguna; separa: BM Rab w5-6, BM Sel w9-10. Tangguh.
+- Aplikasi: tulisan sel panjang dikecilkan (.lc/.lt b.md/.ln); BY dipaparkan dalam jadual kelas tanpa nama guru (slotInfo, gaya aSc).
+- Fail aSc belum dikemas kini dengan perubahan hari ini.
+- **Ketetapan Jana (pengguna 2026-12-08):** semasa menjana jadual, set DAHULU pemulihan (PBM/PMT), PJ, Tasmik (TAS), Pendidikan Moral (serentak PAI) dan semua subjek berpasangan; baru subjek lain. Dalam aplikasi: `genBorang` kini guna `prioOf` (pemulihan 40000 > PJ 30000 > PM/TAS/berpasangan 20000). NOTA: `genBorang` belum menjana PBM/PMT (pemulihan tiada dalam `kur`, dan pelajaran kelas Tahun 1–6 dibuang semasa jana) — itulah sebab pemulihan hilang. Selepas jana, masukkan semula pemulihan dahulu.
+- Carian CP-SAT (scratchpad /home/claude/fix/cp638.py) 3A+3E gabung dengan susun semula 2 kelas: tidak muat tanpa langgar peraturan LIZ (beban harian/berturut/tukar kelas) jika 2D/2E juga perlu. Perlu jana semula Tahun 2–3 dengan pemulihan diset dahulu.
+- **2026-12-09: Kumpulan guru khas.** Menu Kumpulan kini ada medan `guru`, `ikut` (subjek kelas serentak), `bil` (bilangan waktu), `pecahan`. `genBorang` gabungkan blok `ikut` kelas-kelas kumpulan menjadi satu blok (`b.cs`, `khas:true`) + pelajaran guru khas `[guru,d,p,sub,cls]`, disusun paling awal. `janaSetup` sedia menyatukan unit yang berkongsi kelas. DB v644 `groups`: Pemulihan BM/MT 3A+3E (gabung), 2D, 2E (LIZ, 6=2+2+2 / 4=2+2). Diuji dengan jsdom (/tmp/t2.js): 30 waktu LIZ, semua serentak BM/MT.
+- **2026-12-09 (v650): 5 pertindihan guru dibetulkan** (NISA Sel w7, AISY Sel w7, DMW Rab w2, FNF Rab w9, ILA Kha w7) dengan alih 18 blok dalam kelas 2A, 2C, 4A, 4D, 3E, 1A, 2E (carian CP-SAT, scratchpad /home/claude/fix5/cp3.py; had 3 berturut, 7 sehari, PKR Tahun 1). Dibuat melalui migrasi sekali-jalan `once.fixTindih1209` dalam `norm()` + `window.__pushOnce` (simpan ke DB sekali). Fail aSc baharu: `C:\TimeTables\JW VERSI 4 - 9 DIS TIADA TINDIH.roz` (dari `jadual-waktu-2027-aSc-9dis.xml`), loceng belum diset.
+
+## 2026-12-09 (malam)
+- **BM Tahun 1 jadi 10 waktu (2+2+2+2+2)** atas permintaan pengguna. Migrasi `once.bmT1x10` dalam `norm()` buang 14 pelajaran BM (waktu ke-3 blok 3 waktu): 1A Isn w6, Sel w6; 1C Rab w6, Kha w6; 1D Sel w6, Rab w6; 1E Sel w6, Kha w0; 1O Isn w6, Jum w7; 1P Isn w6, Sel w0; 1R Isn w7, Jum w6. `kur[1].BM=10`, `pola[1].BM='2+2+2+2+2'`. Slot kosong kelas belum diisi.
+
+## 2026-12-10: Tasmik + PKR Tahun 1
+- Pengguna: Tahun 1 setiap hari **Tasmik 15 minit (09:10–09:25) + PKR 15 minit (09:25–09:40)** sebelum rehat; rehat Tahun 1 jadi 09:40–10:10; waktu selepas rehat anjak 30 minit (Tahun 1 waktu 12 = 13:40–14:10). Waktu 1 sekolah kekal 7:40 (7:30–7:40 sebelum kelas).
+- Aplikasi v1796873500: `PK={code:'TAS/PKR',name:'Tasmik & Pembentukan Karakter',min:30}`; nota "15 minit lewat" jadi 30. Andaian (pengguna tidak jawab): guru waktu sebelumnya (waktu 3, 08:40–09:10) ambil Tasmik + PKR.
+- Migrasi `once.tasPkr1210` (DB v654): buang TAS 2 waktu seminggu Tahun 1 + `kur[1].TAS`. Untuk pulihkan (v653): 1A Isn w1–2 (ZIZ, MIZ, YAT); 1C Jum w1–2 (ZIZ, TIM, CHE); 1D Kha w0–1 (ZIZ, WAA, NSA); 1E Isn w4–5 (ZIZ, YAT, YANI); 1O Rab w6–7 (ZAW, NISA, IRA); 1P Kha w4–5 (TIM, WAA, IRA); 1R Sel w4–5 (MIZ, IRA, SAL).
+- Kesan: PJ1 1O Rab w5 (ASY) kini 10:40–11:10. **Had PJ Tahun 1 kini 11:10 (pengguna 2026-12-10; `PJ_END_T1=670`, dulu 10:55)** — jadi 1O Rab w5 OK. PJ1 lewat yang tinggal: 1A Sel w11, 1E Kha w9, 1P Isn w11. Fail aSc Bells 2 perlu dikemas kini.
+
+## 2026-12-16: 1 AMBER diimport dari aSc
+- Pengguna susun 1 AMBER dalam aSc (`C:\TimeTables\jw versi#1 (4 januari 2027).roz`; fail itu hanya ada 1A & 3A). Eksport XML: `C:\TimeTables\eksport-4jan2027-16dis.xml` (Fail → Ekspot → aSc Timetables 2012 XML).
+- Migrasi `once.asc1A1216` (DB v677): ganti semua pelajaran kelas [2]. TAS 2 waktu dalam aSc dibuang (Tasmik kini slot PKR). 9 blok dialih untuk elak 4 tindihan (MIZ Isn w2–3, RR Kha w6, RAN Sel w8, YAT PKR Isn). Baki: BM dua kali Isnin; Isnin tamat w11; beberapa guru >3 berturut.
+- 3 AMBER dari aSc TIDAK diimport: kad REHAT di tempat salah (pelajaran jatuh pada rehat Tahun 3) & pemulihan 3E tidak sepadan. Tunggu pengguna betulkan di aSc.
