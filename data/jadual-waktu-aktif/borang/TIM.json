@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1797509017983,
+  "dihantar": 1797513342228,
   "guru": "FATIMAH BT MOHD HAIDER",
   "kod": "TIM",
   "oleh": "",
@@ -50,6 +50,13 @@
       ],
       "kod": "TAS",
       "nama": "Tasmik"
+    },
+    {
+      "kelas": [
+        "1 PEARL"
+      ],
+      "kod": "PKR",
+      "nama": "Pembentukan Karakter"
     }
   ]
 }

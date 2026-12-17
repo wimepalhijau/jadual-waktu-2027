@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1795359504931,
+  "dihantar": 1797513342228,
   "guru": "RAMIZAH BINTI ABU NAIM",
   "kod": "RAN",
   "oleh": "DATIN MARIATI",
@@ -23,6 +23,13 @@
       ],
       "kod": "RBT",
       "nama": "Reka Bentuk dan Teknologi"
+    },
+    {
+      "kelas": [
+        "1 AMBER"
+      ],
+      "kod": "PKR",
+      "nama": "Pembentukan Karakter"
     }
   ]
 }

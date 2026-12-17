@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1796179650182,
+  "dihantar": 1797513342228,
   "guru": "NORHUDA BT AZMAN",
   "kod": "HUD",
   "oleh": "DATIN MARIATI",
@@ -13,6 +13,14 @@
       ],
       "kod": "MT",
       "nama": "Matematik"
+    },
+    {
+      "kelas": [
+        "1 CRYSTAL",
+        "1 RUBY"
+      ],
+      "kod": "PKR",
+      "nama": "Pembentukan Karakter"
     }
   ]
 }

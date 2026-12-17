@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1797508578405,
+  "dihantar": 1797513342228,
   "guru": "CHE SABARIAH BINTI MAT DAUD",
   "kod": "CHE",
   "oleh": "Borang Guru PAI (Ustazah Nur Syazwani)",
@@ -53,6 +53,13 @@
       ],
       "kod": "TAS",
       "nama": "Tasmik"
+    },
+    {
+      "kelas": [
+        "1 CRYSTAL"
+      ],
+      "kod": "PKR",
+      "nama": "Pembentukan Karakter"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1797508694336,
+  "dihantar": 1797513342228,
   "guru": "SHAHIRA BT. MOHD ZAMARI",
   "kod": "IRA",
   "oleh": "DATIN MARIATI",
@@ -29,6 +29,13 @@
       ],
       "kod": "TAS",
       "nama": "Tasmik"
+    },
+    {
+      "kelas": [
+        "1 DIAMOND"
+      ],
+      "kod": "PKR",
+      "nama": "Pembentukan Karakter"
     }
   ]
 }

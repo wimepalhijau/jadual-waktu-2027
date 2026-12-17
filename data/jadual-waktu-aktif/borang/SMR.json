@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1794801821218,
+  "dihantar": 1797513342228,
   "guru": "SITI MADIHAH BT. RUSDI",
   "kod": "SMR",
   "oleh": "",
@@ -13,6 +13,14 @@
       ],
       "kod": "BI",
       "nama": "Bahasa Inggeris"
+    },
+    {
+      "kelas": [
+        "1 CRYSTAL",
+        "1 RUBY"
+      ],
+      "kod": "PKR",
+      "nama": "Pembentukan Karakter"
     }
   ]
 }

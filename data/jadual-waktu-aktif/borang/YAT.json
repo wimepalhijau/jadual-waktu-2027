@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1794979534902,
+  "dihantar": 1797513342228,
   "guru": "HAYATI BINTI BAIR",
   "kod": "YAT",
   "oleh": "Borang Guru PAI (Ustazah Nur Syazwani)",
@@ -53,6 +53,13 @@
       ],
       "kod": "TAS",
       "nama": "Tasmik"
+    },
+    {
+      "kelas": [
+        "1 EMERALD"
+      ],
+      "kod": "PKR",
+      "nama": "Pembentukan Karakter"
     }
   ]
 }

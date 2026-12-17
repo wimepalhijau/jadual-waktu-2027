@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1796180442197,
+  "dihantar": 1797513342228,
   "guru": "ANUAR BIN IBRAHIM",
   "kod": "NUA",
   "oleh": "DATIN MARIATI",
@@ -12,6 +12,14 @@
       ],
       "kod": "BM",
       "nama": "Bahasa Melayu"
+    },
+    {
+      "kelas": [
+        "1 DIAMOND",
+        "1 PEARL"
+      ],
+      "kod": "PKR",
+      "nama": "Pembentukan Karakter"
     }
   ]
 }

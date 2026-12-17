@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1795144452307,
+  "dihantar": 1797513342228,
   "guru": "MD SHAHRIL B. MD SHUKRI",
   "kod": "RIL",
   "oleh": "",
@@ -27,6 +27,14 @@
       ],
       "kod": "PK",
       "nama": "Pendidikan Kesihatan"
+    },
+    {
+      "kelas": [
+        "1 EMERALD",
+        "1 PEARL"
+      ],
+      "kod": "PKR",
+      "nama": "Pembentukan Karakter"
     }
   ]
 }

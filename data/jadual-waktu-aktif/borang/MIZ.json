@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1794979534901,
+  "dihantar": 1797513342228,
   "guru": "AHMAD TAMIZI B. AHMAD",
   "kod": "MIZ",
   "oleh": "Borang Guru PAI (Ustazah Nur Syazwani)",
@@ -51,6 +51,13 @@
       ],
       "kod": "TAS",
       "nama": "Tasmik"
+    },
+    {
+      "kelas": [
+        "1 RUBY"
+      ],
+      "kod": "PKR",
+      "nama": "Pembentukan Karakter"
     }
   ]
 }

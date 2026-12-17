@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1797508158971,
+  "dihantar": 1797513342228,
   "guru": "ABD AZIZ BIN MOHD ZAIN",
   "kod": "ZIZ",
   "oleh": "DATIN MARIATI",
@@ -28,6 +28,15 @@
       ],
       "kod": "TAS",
       "nama": "Tasmik"
+    },
+    {
+      "kelas": [
+        "1 AMBER",
+        "1 CRYSTAL",
+        "1 EMERALD"
+      ],
+      "kod": "PKR",
+      "nama": "Pembentukan Karakter"
     }
   ]
 }
