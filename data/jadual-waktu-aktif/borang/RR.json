@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1797514456956,
+  "dihantar": 1797514691259,
   "guru": "RASYADA BINTI RAHIM",
   "kod": "RR",
   "oleh": "",
@@ -15,18 +15,6 @@
     },
     {
       "kelas": [
-        "6 AMBER",
-        "6 DIAMOND",
-        "6 CRYSTAL",
-        "4 AMBER",
-        "2 CRYSTAL",
-        "2 AMBER"
-      ],
-      "kod": "SN",
-      "nama": "Sains"
-    },
-    {
-      "kelas": [
         "6 AMBER"
       ],
       "kod": "PSV",
@@ -38,6 +26,17 @@
       ],
       "kod": "PKR",
       "nama": "Pembentukan Karakter"
+    },
+    {
+      "kelas": [
+        "2 AMBER",
+        "2 CRYSTAL",
+        "6 AMBER",
+        "6 CRYSTAL",
+        "6 DIAMOND"
+      ],
+      "kod": "SN",
+      "nama": "Sains"
     }
   ]
 }

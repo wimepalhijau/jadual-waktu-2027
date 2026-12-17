@@ -1,20 +1,10 @@
 {
   "catatan": "",
-  "dihantar": 1797513342228,
+  "dihantar": 1797514691259,
   "guru": "NOR ALIA IZYAN BT. MOHD RASLI",
   "kod": "ALIA",
   "oleh": "DATIN MARIATI",
   "subjek": [
-    {
-      "kelas": [
-        "4 OPAL",
-        "5 CRYSTAL",
-        "2 EMERALD",
-        "2 DIAMOND"
-      ],
-      "kod": "SN",
-      "nama": "Sains"
-    },
     {
       "kelas": [
         "4 OPAL"
@@ -28,6 +18,17 @@
       ],
       "kod": "ADM",
       "nama": "Alam dan Manusia"
+    },
+    {
+      "kelas": [
+        "2 DIAMOND",
+        "2 EMERALD",
+        "4 AMBER",
+        "4 OPAL",
+        "5 CRYSTAL"
+      ],
+      "kod": "SN",
+      "nama": "Sains"
     }
   ]
 }
