@@ -44,7 +44,7 @@ Versi asal (sumber kebenaran untuk suntingan bersama guru) berada di claude.ai:
 
 - `classes[i]` `{code,name,guru,pgk,catatan}` — indeks i dipakai dalam pelajaran. 0–1 Prasekolah, kemudian Tahun 1…6.
 - `teachers[i]` `{code(3 huruf),name,subs[],pentadbir?,off:["hari,waktu"],habis:"HH:MM",depan:n}`.
-- `lessons[]` = `[guru_idx, hari 0–4 (Isnin–Jumaat), waktu 0–11, kod_subjek, [kelas_idx…]]`. Waktu k = 07:40 + 30k minit. `PER` (perhimpunan Isnin waktu 0) dan `BY` (Jumaat waktu 0) bukan mengajar.
+- `lessons[]` = `[guru_idx, hari 0–4 (Isnin–Jumaat), waktu 0–11, kod_subjek, [kelas_idx…]]`. Waktu k = 07:40 + 30k minit. `PER` (perhimpunan Isnin waktu 0) bukan mengajar. Bacaan Yasin (`BY`) sudah dibuang; Jumaat waktu 0 (7:40) ialah waktu mengajar biasa (disahkan 2026-12-18).
 - `kur[tahun][subjek]` waktu seminggu; `pola[tahun][subjek]` susunan blok (cth `3+3+2+2+2`).
 - `rehat[tahun]` = indeks waktu rehat; `rehatEx` minit tambahan Prasekolah.
 - `pairSubs` subjek dua guru serentak (ADM, TAS, PI(q2)); `groups` kumpulan serentak.
