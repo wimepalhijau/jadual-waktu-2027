@@ -1,0 +1,23 @@
+{
+  "catatan": "",
+  "dihantar": 1797503743574,
+  "guru": "AMIZAH",
+  "kod": "AMI",
+  "oleh": "Cikgu Hawimah",
+  "subjek": [
+    {
+      "kelas": [
+        "6 OPAL"
+      ],
+      "kod": "BI",
+      "nama": "Bahasa Inggeris"
+    },
+    {
+      "kelas": [
+        "3 EMERALD"
+      ],
+      "kod": "PSV",
+      "nama": "Pendidikan Seni Visual"
+    }
+  ]
+}
