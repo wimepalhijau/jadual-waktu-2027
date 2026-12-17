@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1794979534902,
+  "dihantar": 1797510658955,
   "guru": "NOR AZWA ASSHIFA' BT. ASSERI",
   "kod": "WAA",
   "oleh": "Borang Guru PAI (Ustazah Nur Syazwani)",
@@ -53,6 +53,13 @@
       ],
       "kod": "TAS",
       "nama": "Tasmik"
+    },
+    {
+      "kelas": [
+        "1 DIAMOND"
+      ],
+      "kod": "PKR",
+      "nama": "Pembentukan Karakter"
     }
   ]
 }

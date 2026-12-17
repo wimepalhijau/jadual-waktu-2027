@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1796698047499,
+  "dihantar": 1797510658955,
   "guru": "DANIAL HAZIQ BIN ABDULLAH",
   "kod": "DHA",
   "oleh": "DATIN MARIATI",
@@ -28,11 +28,17 @@
     },
     {
       "kelas": [
-        "4 AMBER",
         "6 EMERALD"
       ],
       "kod": "PSV",
       "nama": "Pendidikan Seni Visual"
+    },
+    {
+      "kelas": [
+        "1 OPAL"
+      ],
+      "kod": "PKR",
+      "nama": "Pembentukan Karakter"
     }
   ]
 }

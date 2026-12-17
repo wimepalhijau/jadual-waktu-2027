@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1796179391182,
+  "dihantar": 1797510658955,
   "guru": "FAUZIAH BINTI HUSIN",
   "kod": "GEE",
   "oleh": "DATIN MARIATI",
@@ -21,6 +21,13 @@
       ],
       "kod": "SEJ",
       "nama": "Sejarah"
+    },
+    {
+      "kelas": [
+        "1 AMBER"
+      ],
+      "kod": "PKR",
+      "nama": "Pembentukan Karakter"
     }
   ]
 }

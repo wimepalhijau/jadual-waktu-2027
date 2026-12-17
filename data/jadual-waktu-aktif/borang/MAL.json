@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1796186938456,
+  "dihantar": 1797510658955,
   "guru": "NORUL AKMAL BT. MOHD YUSOF",
   "kod": "MAL",
   "oleh": "DATIN MARIATI",
@@ -21,6 +21,13 @@
       ],
       "kod": "SEJ",
       "nama": "Sejarah"
+    },
+    {
+      "kelas": [
+        "1 EMERALD"
+      ],
+      "kod": "PKR",
+      "nama": "Pembentukan Karakter"
     }
   ]
 }

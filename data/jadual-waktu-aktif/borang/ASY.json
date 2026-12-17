@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1796187376777,
+  "dihantar": 1797510658954,
   "guru": "MUHAMMAD ASYRAF B. MD NAWI",
   "kod": "ASY",
   "oleh": "",
@@ -44,6 +44,13 @@
       ],
       "kod": "PK",
       "nama": "Pendidikan Kesihatan"
+    },
+    {
+      "kelas": [
+        "1 RUBY"
+      ],
+      "kod": "PKR",
+      "nama": "Pembentukan Karakter"
     }
   ]
 }

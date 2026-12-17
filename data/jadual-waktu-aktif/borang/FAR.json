@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1794934885440,
+  "dihantar": 1797510658955,
   "guru": "NUR FARAHAIN BT. SURIA AFFANDY",
   "kod": "FAR",
   "oleh": "",
@@ -21,6 +21,13 @@
       ],
       "kod": "PSV",
       "nama": "Pendidikan Seni Visual"
+    },
+    {
+      "kelas": [
+        "1 RUBY"
+      ],
+      "kod": "PKR",
+      "nama": "Pembentukan Karakter"
     }
   ]
 }

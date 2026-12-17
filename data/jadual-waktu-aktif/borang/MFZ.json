@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1795144927668,
+  "dihantar": 1797510658955,
   "guru": "MUHAMMAD FARHAN B. ZAKARIA",
   "kod": "MFZ",
   "oleh": "DATIN MARIATI",
@@ -41,6 +41,13 @@
       ],
       "kod": "PJ1",
       "nama": "Pendidikan Jasmani"
+    },
+    {
+      "kelas": [
+        "1 PEARL"
+      ],
+      "kod": "PKR",
+      "nama": "Pembentukan Karakter"
     }
   ]
 }

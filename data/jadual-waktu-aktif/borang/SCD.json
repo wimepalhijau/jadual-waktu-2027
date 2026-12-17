@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1793983653886,
+  "dihantar": 1797510658955,
   "guru": "SHOLEHAH BT CHE DOK",
   "kod": "SCD",
   "oleh": "",
@@ -67,6 +67,13 @@
       ],
       "kod": "PJ3",
       "nama": "Pendidikan Jasmani"
+    },
+    {
+      "kelas": [
+        "1 EMERALD"
+      ],
+      "kod": "PKR",
+      "nama": "Pembentukan Karakter"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1793984783831,
+  "dihantar": 1797510658955,
   "guru": "SYAFIA SYAFINAZ BINTI AHMAD FADZIL",
   "kod": "FIA",
   "oleh": "",
@@ -45,6 +45,13 @@
       ],
       "kod": "PJ3",
       "nama": "Pendidikan Jasmani"
+    },
+    {
+      "kelas": [
+        "1 OPAL"
+      ],
+      "kod": "PKR",
+      "nama": "Pembentukan Karakter"
     }
   ]
 }
