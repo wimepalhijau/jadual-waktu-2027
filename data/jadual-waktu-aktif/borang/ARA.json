@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1796179299046,
+  "dihantar": 1797509623894,
   "guru": "CHE SUHARRA BINTI CHE ALI MOHAMED",
   "kod": "ARA",
   "oleh": "DATIN MARIATI",
@@ -14,13 +14,17 @@
     },
     {
       "kelas": [
+        "4 AMBER",
+        "4 DIAMOND",
         "4 EMERALD",
         "4 OPAL",
+        "5 AMBER",
         "5 DIAMOND",
         "5 EMERALD",
         "5 OPAL",
         "6 DIAMOND",
-        "6 EMERALD"
+        "6 EMERALD",
+        "6 OPAL"
       ],
       "kod": "SEJ",
       "nama": "Sejarah"
