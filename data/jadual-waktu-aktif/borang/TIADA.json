@@ -1,0 +1,31 @@
+{
+  "catatan": "Dulu MKH (MOHD KHAIRI) - dibuang 16 Dis 2026",
+  "dihantar": 1797510037543,
+  "guru": "TIADA GURU",
+  "kod": "TIADA",
+  "oleh": "DATIN MARIATI",
+  "subjek": [
+    {
+      "kelas": [
+        "6 DIAMOND"
+      ],
+      "kod": "PJ6",
+      "nama": "Pendidikan Jasmani"
+    },
+    {
+      "kelas": [
+        "5 OPAL"
+      ],
+      "kod": "PJ5",
+      "nama": "Pendidikan Jasmani"
+    },
+    {
+      "kelas": [
+        "5 OPAL",
+        "6 DIAMOND"
+      ],
+      "kod": "PK",
+      "nama": "Pendidikan Kesihatan"
+    }
+  ]
+}
