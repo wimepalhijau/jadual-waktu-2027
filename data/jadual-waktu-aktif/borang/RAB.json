@@ -1,12 +1,14 @@
 {
   "catatan": "",
-  "dihantar": 1797502675591,
+  "dihantar": 1797504561438,
   "guru": "RABIYAH",
   "kod": "RAB",
   "oleh": "Cikgu Hawimah",
   "subjek": [
     {
       "kelas": [
+        "3 EMERALD",
+        "4 DIAMOND",
         "5 CRYSTAL"
       ],
       "kod": "PI(j)",
@@ -14,6 +16,8 @@
     },
     {
       "kelas": [
+        "3 EMERALD",
+        "4 DIAMOND",
         "5 CRYSTAL"
       ],
       "kod": "PI(u)",
@@ -21,6 +25,8 @@
     },
     {
       "kelas": [
+        "3 EMERALD",
+        "4 DIAMOND",
         "5 CRYSTAL"
       ],
       "kod": "PI(q1)",
@@ -28,6 +34,9 @@
     },
     {
       "kelas": [
+        "3 EMERALD",
+        "4 DIAMOND",
+        "5 AMBER",
         "5 CRYSTAL"
       ],
       "kod": "PI(q2)",
@@ -35,7 +44,11 @@
     },
     {
       "kelas": [
-        "5 CRYSTAL"
+        "3 EMERALD",
+        "4 DIAMOND",
+        "5 AMBER",
+        "5 CRYSTAL",
+        "6 CRYSTAL"
       ],
       "kod": "TAS",
       "nama": "Tasmik"
