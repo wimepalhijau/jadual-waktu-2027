@@ -20,6 +20,13 @@
       ],
       "kod": "PSV",
       "nama": "Pendidikan Seni Visual"
+    },
+    {
+      "kelas": [
+        "1 AMBER"
+      ],
+      "kod": "PM",
+      "nama": "Pendidikan Moral"
     }
   ]
 }
