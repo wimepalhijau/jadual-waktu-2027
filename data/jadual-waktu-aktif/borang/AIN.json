@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1795074907929,
+  "dihantar": 1797514391114,
   "guru": "NURUL AIN BT. ALIAS",
   "kod": "AIN",
   "oleh": "DATIN MARIATI",
@@ -29,6 +29,13 @@
       ],
       "kod": "ADM",
       "nama": "Alam dan Manusia"
+    },
+    {
+      "kelas": [
+        "1 PEARL"
+      ],
+      "kod": "PKR",
+      "nama": "Pembentukan Karakter"
     }
   ]
 }
