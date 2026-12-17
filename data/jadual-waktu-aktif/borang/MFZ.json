@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1797513342228,
+  "dihantar": 1797526138433,
   "guru": "MUHAMMAD FARHAN B. ZAKARIA",
   "kod": "MFZ",
   "oleh": "DATIN MARIATI",
@@ -22,14 +22,16 @@
     {
       "kelas": [
         "5 CRYSTAL",
-        "6 CRYSTAL"
+        "6 CRYSTAL",
+        "5 OPAL"
       ],
       "kod": "PK",
       "nama": "Pendidikan Kesihatan"
     },
     {
       "kelas": [
-        "5 CRYSTAL"
+        "5 CRYSTAL",
+        "5 OPAL"
       ],
       "kod": "PJ5",
       "nama": "Pendidikan Jasmani"

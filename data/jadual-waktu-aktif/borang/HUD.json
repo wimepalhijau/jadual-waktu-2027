@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1797513342228,
+  "dihantar": 1797526138433,
   "guru": "NORHUDA BT AZMAN",
   "kod": "HUD",
   "oleh": "DATIN MARIATI",
@@ -21,6 +21,14 @@
       ],
       "kod": "PKR",
       "nama": "Pembentukan Karakter"
+    },
+    {
+      "kelas": [
+        "2 AMBER",
+        "2 CRYSTAL"
+      ],
+      "kod": "PSV",
+      "nama": "PSV"
     }
   ]
 }

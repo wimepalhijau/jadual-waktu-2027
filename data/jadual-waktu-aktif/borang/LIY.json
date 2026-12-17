@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1797509623894,
+  "dihantar": 1797526138433,
   "guru": "LIYANA SOC",
   "kod": "LIY",
   "oleh": "DATIN MARIATI",
@@ -13,6 +13,13 @@
       ],
       "kod": "BM",
       "nama": "Bahasa Melayu"
+    },
+    {
+      "kelas": [
+        "5 EMERALD"
+      ],
+      "kod": "RBT",
+      "nama": "RBT"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1796438534148,
+  "dihantar": 1797526138433,
   "guru": "ISKANDAR RAZIN TSEN B. ABDULLAH",
   "kod": "IS",
   "oleh": "DATIN MARIATI",
@@ -15,7 +15,8 @@
     },
     {
       "kelas": [
-        "6 AMBER"
+        "6 AMBER",
+        "6 DIAMOND"
       ],
       "kod": "PJ6",
       "nama": "Pendidikan Jasmani"
@@ -24,7 +25,8 @@
       "kelas": [
         "3 CRYSTAL",
         "3 OPAL",
-        "6 AMBER"
+        "6 AMBER",
+        "6 DIAMOND"
       ],
       "kod": "PK",
       "nama": "Pendidikan Kesihatan"

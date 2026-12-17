@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1797513342228,
+  "dihantar": 1797526138433,
   "guru": "ANUAR BIN IBRAHIM",
   "kod": "NUA",
   "oleh": "DATIN MARIATI",
@@ -20,6 +20,15 @@
       ],
       "kod": "PKR",
       "nama": "Pembentukan Karakter"
+    },
+    {
+      "kelas": [
+        "3 PEARL",
+        "3 EMERALD",
+        "3 OPAL"
+      ],
+      "kod": "DMZ",
+      "nama": "DMZ"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "catatan": "",
-  "dihantar": 1794998467798,
+  "dihantar": 1797526138433,
   "guru": "AISYAH FARANAZ BINTI AWALLUDDIN",
   "kod": "AISY",
   "oleh": "",
@@ -8,8 +8,7 @@
     {
       "kelas": [
         "1 DIAMOND",
-        "2 CRYSTAL",
-        "2 DIAMOND"
+        "2 CRYSTAL"
       ],
       "kod": "BI",
       "nama": "Bahasa Inggeris"
@@ -19,7 +18,9 @@
         "2 AMBER",
         "2 CRYSTAL",
         "3 AMBER",
-        "3 CRYSTAL"
+        "3 CRYSTAL",
+        "2 DIAMOND",
+        "2 EMERALD"
       ],
       "kod": "DMZ",
       "nama": "Dunia Muzik"
