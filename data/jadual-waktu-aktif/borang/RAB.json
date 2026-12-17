@@ -1,0 +1,44 @@
+{
+  "catatan": "",
+  "dihantar": 1797502675591,
+  "guru": "RABIYAH",
+  "kod": "RAB",
+  "oleh": "Cikgu Hawimah",
+  "subjek": [
+    {
+      "kelas": [
+        "5 CRYSTAL"
+      ],
+      "kod": "PI(j)",
+      "nama": "PI(j)"
+    },
+    {
+      "kelas": [
+        "5 CRYSTAL"
+      ],
+      "kod": "PI(u)",
+      "nama": "PI(u)"
+    },
+    {
+      "kelas": [
+        "5 CRYSTAL"
+      ],
+      "kod": "PI(q1)",
+      "nama": "PI(q1)"
+    },
+    {
+      "kelas": [
+        "5 CRYSTAL"
+      ],
+      "kod": "PI(q2)",
+      "nama": "PI(q2)"
+    },
+    {
+      "kelas": [
+        "5 CRYSTAL"
+      ],
+      "kod": "TAS",
+      "nama": "Tasmik"
+    }
+  ]
+}

@@ -8,7 +8,7 @@
     {
       "kelas": [
         "3 PEARL",
-        "5 CRYSTAL"
+        "5 EMERALD"
       ],
       "kod": "PI(j)",
       "nama": "PI(j)"
@@ -16,7 +16,7 @@
     {
       "kelas": [
         "3 PEARL",
-        "5 CRYSTAL"
+        "5 EMERALD"
       ],
       "kod": "PI(q1)",
       "nama": "PI(q1)"
@@ -26,7 +26,7 @@
         "3 AMBER",
         "3 OPAL",
         "3 PEARL",
-        "5 CRYSTAL",
+        "5 EMERALD",
         "6 DIAMOND"
       ],
       "kod": "PI(q2)",
@@ -35,7 +35,7 @@
     {
       "kelas": [
         "3 PEARL",
-        "5 CRYSTAL"
+        "5 EMERALD"
       ],
       "kod": "PI(u)",
       "nama": "PI(u)"
@@ -46,8 +46,8 @@
         "3 EMERALD",
         "3 OPAL",
         "3 PEARL",
-        "5 CRYSTAL",
         "5 DIAMOND",
+        "5 EMERALD",
         "6 DIAMOND"
       ],
       "kod": "TAS",
