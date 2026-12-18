@@ -29,6 +29,14 @@
       ],
       "kod": "DMZ",
       "nama": "DMZ"
+    },
+    {
+      "kelas": [
+        "2 DIAMOND",
+        "3 OPAL"
+      ],
+      "kod": "PSV",
+      "nama": "Pendidikan Seni Visual"
     }
   ]
 }
