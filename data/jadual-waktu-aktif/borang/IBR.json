@@ -13,6 +13,13 @@
       ],
       "kod": "BI",
       "nama": "Bahasa Inggeris"
+    },
+    {
+      "kelas": [
+        "4 AMBER"
+      ],
+      "kod": "PSV",
+      "nama": "Pendidikan Seni Visual"
     }
   ]
 }
