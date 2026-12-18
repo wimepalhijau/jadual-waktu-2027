@@ -4,5 +4,13 @@
   "guru": "HEZREEN BIN SININ",
   "kod": "HEZ",
   "oleh": "NAZATULSEMA",
-  "subjek": []
+  "subjek": [
+    {
+      "kelas": [
+        "5 AMBER"
+      ],
+      "kod": "PM",
+      "nama": "Pendidikan Moral"
+    }
+  ]
 }
